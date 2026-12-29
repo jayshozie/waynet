@@ -1,0 +1,19 @@
+version = 1
+SPDX-PackageName = "waynet"
+SPDX-PackageDownloadLocation = "https://github.com/jayshozie/waynet"
+
+[[annotations]]
+path = "third-party/nob.h"
+precedence = "override"
+SPDX-License-Identifier = "MIT"
+SPDX-FileCopyrightText = "Copyright (c) 2024 Alexey Kutepov"
+
+[[annotations]]
+path = [
+    "compile_flags.txt",
+    "README.md",
+    "AUTHORS"
+]
+precedence = "override"
+SPDX-License-Identifier = "AGPL-3.0-only"
+SPDX-FileCopyrightText = "Copyright (C)  2026  The waynet Authors"
