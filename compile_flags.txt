@@ -1,0 +1,6 @@
+-I./include
+-I./third-party
+-I./config
+-Wall
+-Wextra
+-std=gnu23
